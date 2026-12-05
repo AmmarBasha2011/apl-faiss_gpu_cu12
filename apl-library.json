@@ -1,0 +1,20 @@
+{
+  "name": "faiss_gpu_cu12",
+  "package": "faiss-gpu-cu12",
+  "version": "1.0.0",
+  "title": "مكتبة faiss_gpu_cu12 — مكتبة faiss للغة APL للغة APL",
+  "description": "مكتبة faiss للغة APL. كلمات عربية للغة APL تلف حزمة faiss.",
+  "entry": "faiss_gpu_cu12_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "faiss-gpu-cu12"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "faiss_gpu_cu12"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-faiss_gpu_cu12"
+}
