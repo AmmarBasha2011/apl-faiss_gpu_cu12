@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة faiss_gpu_cu12 للغة APL
 
 مكتبة faiss للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `faiss`.
